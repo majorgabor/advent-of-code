@@ -3,3 +3,6 @@ repos:
       rev: 0.7.2
       hooks:
           - id: aoc-tiles
+            args:
+                - --auto-add-tiles-to-git=amend
+            
