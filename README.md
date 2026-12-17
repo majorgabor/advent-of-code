@@ -5,7 +5,7 @@ This repo holds my solutions for [Advent of Code](https://adventofcode.com/)
 ## Progress
 <!-- AOC TILES BEGIN -->
 <h1 align="center">
-  2026 - 12 ⭐ - C++
+  2026 - 14 ⭐ - C++
 </h1>
 <a href="2026/1/part1.cpp">
   <img src=".aoc_tiles/tiles/2026/01.png" width="203px">
@@ -24,6 +24,9 @@ This repo holds my solutions for [Advent of Code](https://adventofcode.com/)
 </a>
 <a href="2026/6/part1.cpp">
   <img src=".aoc_tiles/tiles/2026/06.png" width="203px">
+</a>
+<a href="2026/7/part1.cpp">
+  <img src=".aoc_tiles/tiles/2026/07.png" width="203px">
 </a>
 <h1 align="center">
   2023 - 42 ⭐ - 
